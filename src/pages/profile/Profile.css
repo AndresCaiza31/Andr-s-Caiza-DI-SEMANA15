@@ -1,0 +1,27 @@
+.profile__container {
+    /*min-height: calc(100vh - 80px); /* evita que el header tape */
+    min-height: 50vh;
+    padding-top: 40px;
+    position: relative;
+    z-index: 1;
+    align-items: center;
+    justify-items: center;
+}
+.profile_title{
+color: rgb(206, 6, 6);
+font-size: 56px;
+text-align: center;
+}
+.profile__card {
+    background-color: white;
+    padding: 24px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.profile__card p {
+    margin: 10px 0;
+    color: #1f2933;
+}
